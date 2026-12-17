@@ -17,7 +17,7 @@ Click **Open in Colab**. No login, download or install needed: the data (the pub
 Locally: `pip install scikit-learn pandas matplotlib`, then open `credit_scoring.ipynb` in Jupyter.
 
 ## Your turn
-The bonus section at the end challenges you to beat the models with a better neural network. Write up what you find.
+There is a "Your turn" cell in the Decide section that checks your answer, and three take-home tasks at the end, each with less help than the one before. Write up what you find.
 
 The lender is fictional. Regulatory notes are a summary, not legal advice.
 
