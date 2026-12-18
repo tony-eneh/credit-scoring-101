@@ -12,7 +12,7 @@ You're the first data scientist at a Lagos digital lender, and the CEO asks: *wh
 4. **Defend** the decision: reason codes, a fairness check, and what Nigerian rules expect.
 
 ## Run it
-Click **Open in Colab**. No login, download or install needed: the data (the public German Credit dataset) loads in one line from OpenML.
+Click **Open in Colab**. The data (the public German Credit dataset) loads in one line from OpenML.
 
 Locally: `pip install scikit-learn pandas matplotlib`, then open `credit_scoring.ipynb` in Jupyter.
 
